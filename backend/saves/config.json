@@ -1,0 +1,9 @@
+{
+  "keys": {
+    "move_up": "w",
+    "move_down": "a",
+    "move_left": "s",
+    "move_right": "d",
+    "open_menu": "m"
+  }
+}
